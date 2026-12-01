@@ -57,7 +57,7 @@ const steps = [
 ];
 
 const statement =
-  "I’m Matt, a designer and full-stack developer from England, now living in Japan. I design and build websites and apps from start to finish, and I love making things that work as well as they look.";
+  "I’m Matt, a UX/UI designer and full-stack developer from England, now living in Japan. I design and build websites and apps from start to finish, and I love making things that work as well as they look.";
 
 // Splits text into letters so each one can react to the mouse
 function Letters({ text }) {
@@ -199,7 +199,7 @@ function Home() {
               <a href="#home" className="brand">
                 <span className="brand-name">matt swales®</span>
                 <span className="brand-description">
-                  Designer & full-stack developer
+                  UX/UI designer & full-stack developer
                 </span>
               </a>
 
@@ -348,7 +348,7 @@ function Home() {
               <span className="section-label">02 / A LITTLE ABOUT ME</span>
               <h2>A designer’s eye. A developer’s mind.</h2>
               <p className="about-lead">
-                I’m Matt Swales, a designer and full-stack developer from
+                I’m Matt Swales, a UX/UI designer and full-stack developer from
                 England, now living in Japan. I make complicated things feel
                 simple, without making them feel ordinary.
               </p>

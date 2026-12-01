@@ -64,7 +64,7 @@ function CaseStudy({ study }) {
           <a href="#home" className="brand">
             <span className="brand-name">matt swales®</span>
             <span className="brand-description">
-              Designer & full-stack developer
+              UX/UI designer & full-stack developer
             </span>
           </a>
           <nav className="nav-links">
