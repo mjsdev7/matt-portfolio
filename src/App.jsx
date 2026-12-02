@@ -9,7 +9,7 @@ import caseStudies from "./caseStudies";
 const projects = [
   {
     id: "camp",
-    label: "01 / CAMPING DISCOVERY · RESPONSIVE WEB APP",
+    label: "CAMPING DISCOVERY · RESPONSIVE WEB APP",
     title: "Camp-Navi",
     href: "https://camp-navi.vercel.app/",
     caseStudy: "#/camp-navi",
@@ -21,7 +21,7 @@ const projects = [
   },
   {
     id: "meal",
-    label: "02 / MEAL PLANNING · RESPONSIVE WEB APP",
+    label: "MEAL PLANNING · RESPONSIVE WEB APP",
     title: "Meal-Navi",
     href: "https://github.com/mjsdev7/Meal-Navi",
     caseStudy: "#/meal-navi",
@@ -268,7 +268,7 @@ function Home() {
           <div className="work-title scene">
             <div className="scene-stick section-heading">
               <div className="open-window">
-                <span className="section-label">01 / SELECTED WORK</span>
+                <span className="section-label">SELECTED WORK</span>
                 <h2>Useful by design.</h2>
               </div>
               <span className="section-side-note open-window">
@@ -345,7 +345,7 @@ function Home() {
             </div>
 
             <div className="about-text reveal">
-              <span className="section-label">02 / A LITTLE ABOUT ME</span>
+              <span className="section-label">A LITTLE ABOUT ME</span>
               <h2>A designer’s eye. A developer’s mind.</h2>
               <p className="about-lead">
                 I’m Matt Swales, a UX/UI designer and full-stack developer from
@@ -375,7 +375,7 @@ function Home() {
         <section className="process-section scene" id="process">
           <div className="scene-stick process-grid">
             <div className="process-intro reveal">
-              <span className="section-label">03 / HOW I WORK</span>
+              <span className="section-label">HOW I WORK</span>
               <h2>
                 A clear process.
                 <br />
@@ -390,9 +390,6 @@ function Home() {
             <ol className="process-list">
               {steps.map((s, i) => (
                 <li key={s.title} style={{ "--i": i }}>
-                  <span className="process-number">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
                   <h3>{s.title}</h3>
                   <p>{s.text}</p>
                 </li>
@@ -405,7 +402,7 @@ function Home() {
         <section className="contact-section" id="contact">
           <div className="contact-stick">
             <div className="contact-top reveal">
-              <span className="section-label">04 / GET IN TOUCH</span>
+              <span className="section-label">GET IN TOUCH</span>
               <p>
                 Hiring, or have a project in mind? I’d love to hear from you.
               </p>

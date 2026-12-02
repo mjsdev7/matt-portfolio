@@ -113,3 +113,6 @@
   .project-screen.flip .project-media { order: 0; }
   .work-section .section-heading { padding-block: 4rem 2rem; }
 }
+
+.process-list li { grid-template-columns: 1fr; }
+.meal-preview { aspect-ratio: 1438 / 800; }

@@ -104,27 +104,26 @@ function CaseStudy({ study }) {
         </section>
 
         <Section
-          label="01 / OVERVIEW"
+          label="OVERVIEW"
           title="Project overview"
           paragraphs={study.overview}
         />
         <Section
-          label="02 / BEFORE"
+          label="BEFORE"
           title="Original design"
           paragraphs={study.original}
           shots={<Shots study={study} set="original" />}
         />
         <Section
-          label="03 / AFTER"
+          label="AFTER"
           title="The redesign"
           paragraphs={study.redesign}
           shots={<Shots study={study} set="redesign" />}
         />
-        <Section label="04 / FOCUS" title="Design priorities">
+        <Section label="FOCUS" title="Design priorities">
           <ul className="cs-priorities">
             {study.priorities.map((p, i) => (
               <li key={p.title}>
-                <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{p.title}</h3>
                 <p>{p.text}</p>
               </li>
@@ -132,9 +131,37 @@ function CaseStudy({ study }) {
           </ul>
         </Section>
 
+        {study.decisions && (
+          <Section label="DECISIONS" title="Challenges and decisions">
+            <ul className="cs-decisions">
+              {study.decisions.map((d, i) => (
+                <li key={d.title}>
+                  <h3>{d.title}</h3>
+                  <dl>
+                    <div>
+                      <dt>CHALLENGE</dt>
+                      <dd>{d.challenge}</dd>
+                    </div>
+                    <div>
+                      <dt>DECISION</dt>
+                      <dd>{d.decision}</dd>
+                    </div>
+                    {d.result && (
+                      <div>
+                        <dt>RESULT</dt>
+                        <dd>{d.result}</dd>
+                      </div>
+                    )}
+                  </dl>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
         <section className="cs-outcome">
           <div className="reveal">
-            <span className="section-label">05 / OUTCOME</span>
+            <span className="section-label">OUTCOME</span>
             <p className="cs-outcome-text">{study.outcome}</p>
           </div>
           <div className="cs-outcome-links">
