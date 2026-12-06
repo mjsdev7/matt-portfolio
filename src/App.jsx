@@ -389,7 +389,7 @@ function Home() {
 
             <ol className="process-list">
               {steps.map((s, i) => (
-                <li key={s.title} style={{ "--i": i }}>
+                <li key={s.title} style={{ "--i": i, display: "block" }}>
                   <h3>{s.title}</h3>
                   <p>{s.text}</p>
                 </li>
