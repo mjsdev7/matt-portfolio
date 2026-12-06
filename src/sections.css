@@ -57,7 +57,7 @@
   transform: translateY(calc((1 - var(--quick)) * 30px)) scale(calc(1.06 - var(--quick) * 0.06));
 }
 
-.process-section { display: block; height: 260vh; padding: 0; }
+.process-section { display: block; height: 380vh; padding: 0; }
 .process-grid {
   display: grid;
   grid-template-columns: 1fr 2fr;
