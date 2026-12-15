@@ -23,9 +23,10 @@ const projects = [
     id: "meal",
     label: "MEAL PLANNING · RESPONSIVE WEB APP",
     title: "Meal-Navi",
-    href: "https://github.com/mjsdev7/Meal-Navi",
+    // TODO: replace with your live Meal-Navi URL
+    href: "https://YOUR-MEAL-NAVI-LIVE-URL/",
     caseStudy: "#/meal-navi",
-    aria: "View Meal-Navi on GitHub",
+    aria: "Visit Meal-Navi",
     lines: [
       "Less “what’s for dinner?” More room for living.",
       "Built with React, Node, Express and MongoDB, with JWT login and a recipe API.",
