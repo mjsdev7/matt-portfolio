@@ -231,22 +231,9 @@ function CaseStudy({ study }) {
               {study.decisions.map((d) => (
                 <li key={d.title}>
                   <h3>{d.title}</h3>
-                  <dl>
-                    <div>
-                      <dt>CHALLENGE</dt>
-                      <dd>{d.challenge}</dd>
-                    </div>
-                    <div>
-                      <dt>DECISION</dt>
-                      <dd>{d.decision}</dd>
-                    </div>
-                    {d.result && (
-                      <div>
-                        <dt>RESULT</dt>
-                        <dd>{d.result}</dd>
-                      </div>
-                    )}
-                  </dl>
+                  <p className="cs-challenge">{d.challenge}</p>
+                  <p className="cs-decision">{d.decision}</p>
+                  {d.result && <p className="cs-result">{d.result}</p>}
                 </li>
               ))}
             </ul>

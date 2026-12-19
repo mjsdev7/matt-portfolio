@@ -167,31 +167,32 @@ const caseStudies = {
     // "result" is optional. I left it out because I don't know your results. Add it only if it's true.
     decisions: [
       {
-        title: "The first screen",
+        title: "A first screen that sets the tone",
         challenge:
-          "The first version opened like any other web page. Nothing about it said camping.",
+          "The first version opened like a standard page, so nothing told people what the product was about.",
         decision:
-          "I used a full-screen forest photo and one button, so the first thing you do is start exploring.",
+          "I used full-bleed photography with a single call to action, so the first screen leads people to explore.",
       },
       {
-        title: "Price and location",
+        title: "Price and location up front",
         challenge:
-          "On the old campground page, the price and location were mixed in with the review form and other details.",
+          "On the first campground page, price and location sat among other details and the review form, so a quick judgement took effort.",
         decision:
-          "The new page puts the name, location and price at the top, then the photo.",
+          "The redesigned page leads with the name, location and price, then the photo, before the longer description.",
       },
       {
-        title: "Easy to scan",
+        title: "A hierarchy that’s easy to scan",
         challenge:
-          "Everything on the page had the same weight, so it was hard to see what mattered.",
+          "Default components gave every element the same weight, so pages were hard to scan.",
         decision:
-          "I used a serif for headings and a plain sans for everything else, with small labels above sections.",
+          "I paired a serif for headings with a clean sans for interface text, and used small labels to group content.",
       },
       {
-        title: "Menu on a phone",
-        challenge: "A row of links doesn’t fit on a phone.",
+        title: "Simple navigation on small screens",
+        challenge:
+          "A row of links doesn’t fit a phone, and too many options slow people down.",
         decision:
-          "On mobile the menu opens full screen with three links and one button.",
+          "On mobile, the menu opens full screen with three links and one highlighted action.",
       },
     ],
 

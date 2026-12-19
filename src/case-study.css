@@ -225,35 +225,31 @@
 .cs-decisions li:last-child { padding-bottom: 0; }
 .cs-decisions h3 {
   font-family: var(--sans);
-  font-weight: 500;
-  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  font-weight: 300;
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
   line-height: 1.15;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
-.cs-decisions dl {
-  margin-top: 1.75rem;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.75rem clamp(2rem, 4vw, 3.5rem);
-}
-.cs-decisions dl > div:nth-child(3) { grid-column: 1 / -1; }
-.cs-decisions dt {
-  font-family: var(--mono);
-  font-weight: 400;
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
+.cs-decisions p { max-width: 36rem; }
+.cs-decisions .cs-challenge {
+  margin-top: 1.1rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
   color: var(--muted);
 }
-.cs-decisions dl > div:nth-child(2) dt { color: var(--accent); }
-.cs-decisions dd {
-  margin: 0.7rem 0 0;
-  max-width: 32rem;
-  font-size: 0.95rem;
-  line-height: 1.7;
+.cs-decisions .cs-decision {
+  margin-top: 0.9rem;
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.cs-decisions .cs-result {
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
   color: var(--muted);
 }
-.cs-decisions dl > div:nth-child(2) dd { color: var(--ink); }
 
 .cs-outcome {
   min-height: 85svh;
@@ -298,7 +294,6 @@
   .cs-audit { grid-template-columns: 1fr; }
   .cs-phones { grid-template-columns: 1fr 1fr; row-gap: 2rem; }
   .cs-reflection { grid-template-columns: 1fr; }
-  .cs-decisions dl { grid-template-columns: 1fr; }
 }
 
 /* Phones swipe sideways on small screens so each one stays large enough to read */
