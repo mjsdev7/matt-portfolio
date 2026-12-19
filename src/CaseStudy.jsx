@@ -40,6 +40,67 @@ function Shots({ study, set }) {
   );
 }
 
+/* Original screenshot with numbered pins, matched by a numbered list */
+function Audit({ study }) {
+  const { audit } = study;
+  return (
+    <div className="cs-audit reveal">
+      <figure className="cs-audit-figure">
+        <div className="cs-audit-frame">
+          <img
+            src={`/images/${study.slug}/${audit.image}.jpg`}
+            alt={audit.alt}
+            loading="lazy"
+          />
+          {audit.pins.map((p, i) => (
+            <span
+              key={p.title}
+              className="cs-pin"
+              style={{ left: `${p.x}%`, top: `${p.y}%` }}
+              aria-hidden="true"
+            >
+              {i + 1}
+            </span>
+          ))}
+        </div>
+        <figcaption>{audit.caption.toUpperCase()}</figcaption>
+      </figure>
+      <ol className="cs-audit-list">
+        {audit.pins.map((p, i) => (
+          <li key={p.title}>
+            <span className="cs-pin cs-pin--static">{i + 1}</span>
+            <div>
+              <h3>{p.title}</h3>
+              <p>{p.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/* Mobile screens in simple CSS phone frames */
+function Phones({ study }) {
+  return (
+    <div className="cs-phones reveal">
+      {study.mobile.screens.map((s) => (
+        <figure key={s.key}>
+          <div className="cs-phone">
+            <img
+              src={`/images/${study.slug}/mobile-${s.key}.png`}
+              alt={s.alt}
+              loading="lazy"
+            />
+          </div>
+          <figcaption>{s.label.toUpperCase()}</figcaption>
+          <p>{s.text}</p>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 function CaseStudy({ study }) {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -108,33 +169,66 @@ function CaseStudy({ study }) {
           title="Project overview"
           paragraphs={study.overview}
         />
+
+        {/* NEW: problem and design goals */}
+        {study.problem && (
+          <Section
+            label="PROBLEM"
+            title="The problem"
+            paragraphs={study.problem.paragraphs}
+          >
+            {study.problem.goals && (
+              <>
+                <h3 className="cs-subhead">Design goals</h3>
+                <ul className="cs-goals">
+                  {study.problem.goals.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </Section>
+        )}
+
         <Section
           label="BEFORE"
           title="Original design"
           paragraphs={study.original}
           shots={<Shots study={study} set="original" />}
         />
+
+        {/* NEW: annotated audit of the original design */}
+        {study.audit && (
+          <Section
+            label="AUDIT"
+            title="What wasn’t working"
+            paragraphs={study.audit.intro}
+            shots={<Audit study={study} />}
+          />
+        )}
+
         <Section
           label="AFTER"
           title="The redesign"
           paragraphs={study.redesign}
           shots={<Shots study={study} set="redesign" />}
         />
-        <Section label="FOCUS" title="Design priorities">
-          <ul className="cs-priorities">
-            {study.priorities.map((p, i) => (
-              <li key={p.title}>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-              </li>
-            ))}
-          </ul>
-        </Section>
 
+        {/* NEW: mobile screens */}
+        {study.mobile && (
+          <Section
+            label="MOBILE"
+            title={study.mobile.title}
+            paragraphs={study.mobile.paragraphs}
+            shots={<Phones study={study} />}
+          />
+        )}
+
+        {/* Moved up: decisions are the core of the story */}
         {study.decisions && (
           <Section label="DECISIONS" title="Challenges and decisions">
             <ul className="cs-decisions">
-              {study.decisions.map((d, i) => (
+              {study.decisions.map((d) => (
                 <li key={d.title}>
                   <h3>{d.title}</h3>
                   <dl>
@@ -156,6 +250,45 @@ function CaseStudy({ study }) {
                 </li>
               ))}
             </ul>
+          </Section>
+        )}
+
+        <Section label="FOCUS" title="Design priorities">
+          <ul className="cs-priorities">
+            {study.priorities.map((p) => (
+              <li key={p.title}>
+                <h3>{p.title}</h3>
+                <p>{p.text}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        {/* NEW: reflection and next steps */}
+        {study.reflection && (
+          <Section label="REFLECTION" title="What I’d do next">
+            <div className="cs-reflection">
+              {study.reflection.learned && (
+                <div>
+                  <h3 className="cs-subhead">What I learned</h3>
+                  <ul className="cs-goals">
+                    {study.reflection.learned.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {study.reflection.next && (
+                <div>
+                  <h3 className="cs-subhead">Next steps</h3>
+                  <ul className="cs-goals">
+                    {study.reflection.next.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
           </Section>
         )}
 
