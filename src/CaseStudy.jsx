@@ -240,16 +240,18 @@ function CaseStudy({ study }) {
           </Section>
         )}
 
-        <Section label="FOCUS" title="Design priorities">
-          <ul className="cs-priorities">
-            {study.priorities.map((p) => (
-              <li key={p.title}>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-              </li>
-            ))}
-          </ul>
-        </Section>
+        {study.priorities && (
+          <Section label="FOCUS" title="Design priorities">
+            <ul className="cs-priorities">
+              {study.priorities.map((p) => (
+                <li key={p.title}>
+                  <h3>{p.title}</h3>
+                  <p>{p.text}</p>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
 
         {/* NEW: reflection and next steps */}
         {study.reflection && (

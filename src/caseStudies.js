@@ -196,13 +196,6 @@ const caseStudies = {
       },
     ],
 
-    priorities: [
-      { title: "Atmosphere", text: "Immersive photography that sets the tone." },
-      { title: "Discovery", text: "Clear paths to explore places to stay." },
-      { title: "Clarity", text: "A simple structure that is easy to scan." },
-      { title: "Consistency", text: "One visual language across the application." },
-    ],
-
     // ---------- NEW: REFLECTION ----------
     // Keep only lines that are true. Delete the rest.
     reflection: {
