@@ -86,7 +86,6 @@
 .cs-priorities h3 { margin-top: 0.8rem; font-family: var(--sans); font-weight: 300; font-size: clamp(1.5rem, 2.4vw, 2.1rem); letter-spacing: -0.025em; }
 .cs-priorities p { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.6; color: var(--muted); }
 
-/* ===== NEW: shared small pieces ===== */
 .cs-subhead {
   font-family: var(--mono);
   font-weight: 400;
@@ -108,7 +107,6 @@
 }
 .cs-goals li:last-child { border-bottom: 1px solid var(--line); }
 
-/* ===== NEW: annotated audit ===== */
 .cs-audit {
   grid-column: 1 / -1;
   display: grid;
@@ -167,7 +165,6 @@
 }
 .cs-audit-list p { margin-top: 0.4rem; font-size: 0.85rem; line-height: 1.6; color: var(--muted); }
 
-/* ===== NEW: mobile phones ===== */
 .cs-phones {
   grid-column: 1 / -1;
   display: grid;
@@ -207,7 +204,6 @@
   color: var(--ink);
 }
 
-/* ===== NEW: reflection ===== */
 .cs-reflection {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -215,7 +211,6 @@
 }
 .cs-reflection .cs-goals { margin-top: 0.9rem; }
 
-/* ===== NEW: challenges and decisions ===== */
 .cs-decisions { list-style: none; margin: 0; padding: 0; }
 .cs-decisions li {
   padding-block: clamp(2.25rem, 4vw, 3.5rem);
@@ -290,13 +285,11 @@
   .cs-priorities { grid-template-columns: 1fr; }
   .cs-outcome-links { flex-direction: column; }
 
-  /* new */
   .cs-audit { grid-template-columns: 1fr; }
   .cs-phones { grid-template-columns: 1fr 1fr; row-gap: 2rem; }
   .cs-reflection { grid-template-columns: 1fr; }
 }
 
-/* Phones swipe sideways on small screens so each one stays large enough to read */
 @media (max-width: 520px) {
   .cs-phones {
     grid-template-columns: none;

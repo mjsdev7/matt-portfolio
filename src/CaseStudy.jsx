@@ -40,7 +40,6 @@ function Shots({ study, set }) {
   );
 }
 
-/* Original screenshot with numbered pins, matched by a numbered list */
 function Audit({ study }) {
   const { audit } = study;
   return (
@@ -80,7 +79,6 @@ function Audit({ study }) {
   );
 }
 
-/* Mobile screens in simple CSS phone frames */
 function Phones({ study }) {
   return (
     <div className="cs-phones reveal">
@@ -170,7 +168,6 @@ function CaseStudy({ study }) {
           paragraphs={study.overview}
         />
 
-        {/* NEW: problem and design goals */}
         {study.problem && (
           <Section
             label="PROBLEM"
@@ -197,7 +194,6 @@ function CaseStudy({ study }) {
           shots={<Shots study={study} set="original" />}
         />
 
-        {/* NEW: annotated audit of the original design */}
         {study.audit && (
           <Section
             label="AUDIT"
@@ -214,7 +210,6 @@ function CaseStudy({ study }) {
           shots={<Shots study={study} set="redesign" />}
         />
 
-        {/* NEW: mobile screens */}
         {study.mobile && (
           <Section
             label="MOBILE"
@@ -224,7 +219,6 @@ function CaseStudy({ study }) {
           />
         )}
 
-        {/* Moved up: decisions are the core of the story */}
         {study.decisions && (
           <Section label="DECISIONS" title="Challenges and decisions">
             <ul className="cs-decisions">
@@ -253,7 +247,6 @@ function CaseStudy({ study }) {
           </Section>
         )}
 
-        {/* NEW: reflection and next steps */}
         {study.reflection && (
           <Section label="REFLECTION" title="What I’d do next">
             <div className="cs-reflection">

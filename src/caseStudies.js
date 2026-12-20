@@ -32,6 +32,39 @@ const caseStudies = {
       { key: "shopping", label: "Shopping list" },
     ],
     ratio: "16 / 9",
+
+    mobile: {
+      title: "On a phone",
+      paragraphs: [
+        "I checked Meal-Navi at phone size too. Everything stacks into one column, and the navigation folds into a Menu button.",
+      ],
+      screens: [
+        {
+          key: "home",
+          label: "Home",
+          alt: "Meal-Navi mobile home screen with the headline, a Get started button and a photo of a salad bowl",
+          text: "A headline, one button and a photo.",
+        },
+        {
+          key: "planner",
+          label: "Planner",
+          alt: "Meal-Navi mobile planner with a Monday card and breakfast, lunch and dinner dropdowns",
+          text: "Each day is a card with three dropdowns.",
+        },
+        {
+          key: "shopping",
+          label: "Shopping list",
+          alt: "Meal-Navi mobile shopping list with an add field and items grouped under Fruit and Vegetables",
+          text: "Items are grouped by type, with an add field at the top.",
+        },
+        {
+          key: "menu",
+          label: "Menu",
+          alt: "Meal-Navi mobile menu open with About, Planner, Shopping List and Log Out",
+          text: "The menu opens as a list of four links.",
+        },
+      ],
+    },
     priorities: [
       { title: "Information hierarchy", text: "Clear structure for better navigation." },
       { title: "User engagement", text: "A welcoming experience that encourages return visits." },
@@ -62,8 +95,6 @@ const caseStudies = {
       "So I went back to Figma and changed the direction.",
     ],
 
-    // ---------- NEW: PROBLEM ----------
-    // Drafted from your existing copy. Edit anything that isn't true. Delete the field to hide the section.
     problem: {
       paragraphs: [
         "Planning a camping trip means comparing location, price and atmosphere across many places. The first version of Camp-Navi had the right features, but the interface gave no clear way to compare places or decide quickly.",
@@ -82,10 +113,6 @@ const caseStudies = {
       "My aim was to move beyond a functional first pass and give Camp-Navi a character of its own.",
     ],
 
-    // ---------- NEW: ANNOTATED AUDIT ----------
-    // image uses your existing file: /public/images/camp-navi/original-explore.jpg
-    // x and y are percentages from the top left of that image. Adjust until each pin sits on its problem.
-    // The three problems are drawn from the screenshot of the original page. Check they match what you saw.
     audit: {
       intro: [
         "I went back through the first version screen by screen and marked where it made decisions harder.",
@@ -127,9 +154,6 @@ const caseStudies = {
     ],
     ratio: "16 / 10",
 
-    // ---------- NEW: MOBILE ----------
-    // Save the four screenshots in /public/images/camp-navi/ as:
-    //   mobile-home.png, mobile-explore.png, mobile-campground.png, mobile-menu.png
     mobile: {
       title: "Designed for the phone",
       paragraphs: [
@@ -163,8 +187,6 @@ const caseStudies = {
       ],
     },
 
-    // ---------- NEW: DECISIONS ----------
-    // "result" is optional. I left it out because I don't know your results. Add it only if it's true.
     decisions: [
       {
         title: "A first screen that sets the tone",
@@ -196,8 +218,6 @@ const caseStudies = {
       },
     ],
 
-    // ---------- NEW: REFLECTION ----------
-    // Keep only lines that are true. Delete the rest.
     reflection: {
       learned: [
         "Building the first version first made it much easier to see which screens needed better hierarchy.",
