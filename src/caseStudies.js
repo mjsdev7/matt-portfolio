@@ -12,19 +12,16 @@ const caseStudies = {
       { label: "CODE", value: "GitHub ↗", href: "https://github.com/mjsdev7/Meal-Navi" },
     ],
     overview: [
-      "Meal-Navi is a meal-planning application designed to bring weekly meal planning and shopping-list management into one cohesive experience. Combining front-end and back-end development with UI design, the project focuses on making everyday meal planning simple, intuitive and enjoyable.",
-      "I initially built Meal-Navi around its core functionality, developing the homepage, weekly planner and shopping list. After implementing and testing the application myself, I felt the user experience and visual design weren’t fully aligned with my original vision. Although the core features worked, the overall experience lacked the distinctive identity and engaging feel I wanted the product to have.",
-      "This led me to revisit the project in Figma and rethink the direction of the application.",
+      "Meal-Navi is a meal-planning app that brings the weekly planner and the shopping list into one place. I designed and built it, from the Figma screens to the front end and the back end.",
+      "I built the core features first: the homepage, weekly planner and shopping list. Once they worked, I felt the design wasn’t what I had in mind, so I went back to Figma and changed direction.",
     ],
     original: [
-      "The original interface established the foundations of Meal-Navi, using a warm colour palette, bold typography and food photography to create an approachable introduction to the product.",
-      "However, reviewing the application in practice revealed opportunities to strengthen the visual hierarchy, improve consistency across screens, and create a more engaging overall experience.",
-      "My goal was not simply to refresh the appearance, but to reconsider how the design could better support the product’s purpose and encourage users to return to it.",
+      "The original interface used a warm colour palette, bold type and food photography to give the product an approachable start.",
+      "Using it showed me where the hierarchy was weak and where screens felt inconsistent. I wanted to rethink how the design supports the product, not just refresh how it looks.",
     ],
     redesign: [
-      "I explored a more editorial visual direction, combining expressive serif typography, immersive food and lifestyle photography, and a more considered use of colour and whitespace. This established a stronger visual identity while keeping the interface focused on its core purpose.",
-      "I carried the new direction across the homepage, weekly planner and shopping list, refining layouts, typography, spacing and component consistency. I also worked on interactive components and their states to create a more coherent experience across the application.",
-      "The redesign balanced visual character with simplicity. I wanted Meal-Navi to feel polished and inviting without making everyday meal planning unnecessarily complicated.",
+      "I moved to a more editorial direction, with serif headings, food and lifestyle photography, and more white space, while keeping the interface focused on planning meals.",
+      "I carried it across the homepage, weekly planner and shopping list, and worked on the interactive components and their states so the whole app feels consistent.",
     ],
     shots: [
       { key: "home", label: "Homepage" },
@@ -72,7 +69,7 @@ const caseStudies = {
       { title: "Visual priorities", text: "A cohesive design language across the application." },
     ],
     outcome:
-      "The redesign gives Meal-Navi a distinctive visual identity and a stronger foundation across its core features, combining thoughtful design with full-stack development to create a seamless and engaging user experience.",
+      "Meal-Navi now has its own look, carried through the homepage, the planner and the shopping list, on desktop and on a phone.",
     link: { label: "View on GitHub ↗", href: "https://github.com/mjsdev7/Meal-Navi" },
     next: { label: "Next: Camp-Navi →", href: "#/camp-navi" },
   },
@@ -90,15 +87,13 @@ const caseStudies = {
       { label: "LIVE", value: "Visit site ↗", href: "https://camp-navi.vercel.app/" },
     ],
     overview: [
-      "Camp-Navi is a campground discovery platform built to help people explore places to stay and discover destinations across Japan. Campgrounds appear on an interactive map and in a list, each with its own page for photos, location, price and reviews. It combines full-stack development, including Passport login and image uploads, with UI design.",
-      "I built the first version around the core functionality. Once it was working, I looked at it with fresh eyes and felt it looked too simple. The experience worked, but it didn’t capture the feeling of getting outside that the product is about.",
-      "So I went back to Figma and changed the direction.",
+      "Camp-Navi helps people find places to camp across Japan. Campgrounds appear on an interactive map and in a list, each with its own page for photos, location, price and reviews. I designed it and built it, including Passport login and image uploads.",
+      "I built the first version around the core features. Once it worked, I looked at it again and felt it didn’t capture what the product is about: getting outside. So I went back to Figma and changed direction.",
     ],
 
     problem: {
       paragraphs: [
-        "Planning a camping trip means comparing location, price and atmosphere across many places. The first version of Camp-Navi had the right features, but the interface gave no clear way to compare places or decide quickly.",
-        "The information was all there. It just wasn’t prioritised, so people had to work out for themselves where to start and what mattered.",
+        "Planning a camping trip means comparing location, price and atmosphere across many places. The first version had the right features, but gave no clear way to compare places or decide quickly. The information was all there. It just wasn’t prioritised.",
       ],
       goals: [
         "Help people find campsites by where they are",
@@ -108,9 +103,8 @@ const caseStudies = {
     },
 
     original: [
-      "The first version put the core features in place: a map of campgrounds across Japan, a list to browse, and a page for each campground with photos, details, a map and a review form. It also included a dark mode toggle and login.",
-      "It worked, but it relied on default-looking components, and the result looked simple. Most screens read as standard pages rather than a product with its own personality, and nothing about the layout guided people towards finding the right place to stay.",
-      "My aim was to move beyond a functional first pass and give Camp-Navi a character of its own.",
+      "The first version had a map of campgrounds across Japan, a list to browse, and a page for each campground with photos, details, a map and a review form. It also had a dark mode toggle and login.",
+      "It worked, but it used default-looking components and read as a standard page rather than a product with its own character.",
     ],
 
     audit: {
@@ -143,9 +137,8 @@ const caseStudies = {
     },
 
     redesign: [
-      "I moved to a more immersive direction, built around full-bleed forest photography, a light and confident headline style with a warm gold accent, and generous space. The first screen should feel like arriving somewhere, not browsing a list.",
-      "I carried the new direction across the homepage and the main pages, refining layouts, typography and spacing so the interface stays consistent across screen sizes.",
-      "The result keeps the product focused on helping people find a place to stay, with a visual character that matches the idea of getting outside.",
+      "I moved to a more immersive direction: full-bleed forest photography, a light headline style with a warm gold accent, and generous space. The first screen should feel like arriving somewhere, not browsing a list.",
+      "I carried it across the homepage and the main pages, keeping layout, type and spacing consistent across screen sizes.",
     ],
     shots: [
       { key: "home", label: "Homepage" },
@@ -230,7 +223,7 @@ const caseStudies = {
     },
 
     outcome:
-      "The redesign gives Camp-Navi a distinctive identity and a stronger foundation, combining thoughtful design with full-stack development to create an engaging way to discover places to camp across Japan.",
+      "Camp-Navi now looks and feels like a product about camping, and works the same way on desktop and on a phone.",
     link: { label: "Visit site ↗", href: "https://camp-navi.vercel.app/" },
     next: { label: "Next: Meal-Navi →", href: "#/meal-navi" },
   },

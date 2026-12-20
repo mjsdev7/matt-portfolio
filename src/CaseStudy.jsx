@@ -203,6 +203,21 @@ function CaseStudy({ study }) {
           />
         )}
 
+        {study.decisions && (
+          <Section label="DECISIONS" title="Challenges and decisions">
+            <ul className="cs-decisions">
+              {study.decisions.map((d) => (
+                <li key={d.title}>
+                  <h3>{d.title}</h3>
+                  <p className="cs-challenge">{d.challenge}</p>
+                  <p className="cs-decision">{d.decision}</p>
+                  {d.result && <p className="cs-result">{d.result}</p>}
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
         <Section
           label="AFTER"
           title="The redesign"
@@ -217,21 +232,6 @@ function CaseStudy({ study }) {
             paragraphs={study.mobile.paragraphs}
             shots={<Phones study={study} />}
           />
-        )}
-
-        {study.decisions && (
-          <Section label="DECISIONS" title="Challenges and decisions">
-            <ul className="cs-decisions">
-              {study.decisions.map((d) => (
-                <li key={d.title}>
-                  <h3>{d.title}</h3>
-                  <p className="cs-challenge">{d.challenge}</p>
-                  <p className="cs-decision">{d.decision}</p>
-                  {d.result && <p className="cs-result">{d.result}</p>}
-                </li>
-              ))}
-            </ul>
-          </Section>
         )}
 
         {study.priorities && (
