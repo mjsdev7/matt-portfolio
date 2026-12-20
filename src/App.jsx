@@ -23,8 +23,7 @@ const projects = [
     id: "meal",
     label: "MEAL PLANNING · RESPONSIVE WEB APP",
     title: "Meal-Navi",
-    // TODO: replace with your live Meal-Navi URL
-    href: "https://YOUR-MEAL-NAVI-LIVE-URL/",
+    href: "https://meal-navi.vercel.app/",
     caseStudy: "#/meal-navi",
     aria: "Visit Meal-Navi",
     lines: [
