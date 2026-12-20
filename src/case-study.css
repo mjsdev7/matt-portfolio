@@ -90,12 +90,11 @@
 .cs-priorities p { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.6; color: var(--muted); }
 
 .cs-subhead {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-weight: 400;
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: #3d3f4c;
 }
 .cs-body p + .cs-subhead { margin-top: 2.5rem; }
 
@@ -222,12 +221,11 @@
 .cs-decisions li:first-child { padding-top: 0; border-top: 0; }
 .cs-decisions li:last-child { padding-bottom: 0; }
 .cs-decisions h3 {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-weight: 400;
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: #3d3f4c;
 }
 .cs-decisions p { max-width: 40rem; }
 .cs-decisions .cs-challenge {
