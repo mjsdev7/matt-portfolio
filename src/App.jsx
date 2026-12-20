@@ -58,8 +58,6 @@ const steps = [
 
 const statement =
   "I’m Matt, a UX/UI designer and full-stack developer from England, now living in Japan. I design and build websites and apps from start to finish, and I love making things that work as well as they look.";
-
-// Splits text into letters so each one can react to the mouse
 function Letters({ text }) {
   return text.split(" ").map((word, w, all) => (
     <span key={w}>
@@ -84,8 +82,6 @@ function Home() {
       id && !id.startsWith("/") ? document.getElementById(id) : null;
     if (target) window.scrollTo({ top: target.offsetTop, behavior: "instant" });
   }, []);
-
-  // Statement: words go from grey to dark as you scroll past
   useEffect(() => {
     const el = statementRef.current;
     if (!el) return;
@@ -119,7 +115,6 @@ function Home() {
       window.removeEventListener("resize", onScroll);
     };
   }, []);
-  // Scroll reveals: fade elements in the first time they enter the screen
   useEffect(() => {
     const io = new IntersectionObserver(
       (entries) =>
@@ -134,8 +129,6 @@ function Home() {
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, []);
-
-  // Scenes: each pinned page gets --p (0 to 1) as you scroll through it
   useEffect(() => {
     const scenes = document.querySelectorAll(".scene");
     const still = [
@@ -170,8 +163,6 @@ function Home() {
       window.removeEventListener("resize", onScroll);
     };
   }, []);
-
-  // Interactive hero: track the mouse as -0.5 to 0.5 across the hero
   const setPointer = (el, x, y) => {
     el.style.setProperty("--px", x.toFixed(3));
     el.style.setProperty("--py", y.toFixed(3));
@@ -312,8 +303,6 @@ function Home() {
                       </div>
                     </div>
                   </div>
-
-                  {/* Images: public/images/camp-navi.jpg and meal-navi.jpg */}
                   <div className="project-media open-window">
                     <a
                       href={p.href}
@@ -333,7 +322,6 @@ function Home() {
         <section className="about-section scene" id="about">
           <div className="scene-stick about-grid">
             <div className="about-photo reveal">
-              {/* Swap the image: public/images/matt.jpg */}
               <div
                 className="portrait"
                 role="img"
