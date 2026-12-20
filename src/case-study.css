@@ -60,7 +60,7 @@
   letter-spacing: -0.035em;
 }
 .cs-body p { max-width: 40rem; font-size: 0.95rem; line-height: 1.7; color: var(--muted); }
-.cs-body p:first-child { font-size: clamp(1.15rem, 1.8vw, 1.5rem); line-height: 1.5; color: var(--ink); }
+.cs-body p:first-child { font-family: var(--sans); font-size: clamp(1.35rem, 2.6vw, 1.5rem); line-height: 1.4; letter-spacing: -0.025em; color: var(--ink); }
 .cs-body p + p { margin-top: 1.4rem; }
 
 .cs-shots {

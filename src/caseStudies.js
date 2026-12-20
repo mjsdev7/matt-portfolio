@@ -32,7 +32,8 @@ const caseStudies = {
 
     problem: {
       paragraphs: [
-        "Meal-Navi had the features it needed: a weekly planner and a shopping list in one place. But the first version looked plain, with default-looking styling that gave the product no character. People plan meals every week, so I wanted it to feel inviting to come back to.",
+        "Meal-Navi had the features it needed: a weekly planner and a shopping list in one place. But the first version looked plain, with default-looking styling that gave the product no character.",
+        "People plan meals every week, so I wanted it to feel inviting to come back to.",
       ],
     },
 
@@ -56,7 +57,7 @@ const caseStudies = {
     figma: {
       title: "In Figma",
       paragraphs: [
-        "I worked out the redesign in Figma too: a design system with colours, type and components, then desktop layouts and mobile and tablet layouts. Select an image to see it full size.",
+        "I worked out the redesign in Figma too: a design system, then desktop and mobile layouts.",
       ],
       shots: [
         {
@@ -140,7 +141,8 @@ const caseStudies = {
 
     problem: {
       paragraphs: [
-        "Planning a camping trip means comparing location, price and atmosphere across many places. The first version had the right features, but gave no clear way to compare places or decide quickly. The information was all there. It just wasn’t prioritised.",
+        "Planning a camping trip means comparing location, price and atmosphere across many places. The first version had the right features, but gave no clear way to compare places or decide quickly.",
+        "The information was all there. It just wasn’t prioritised.",
       ],
       goals: [
         "Help people find campsites by where they are",
@@ -197,7 +199,7 @@ const caseStudies = {
     figma: {
       title: "In Figma",
       paragraphs: [
-        "I worked out the redesign in Figma. The file has a design system with colours, type styles and buttons, then desktop layouts and tablet and mobile layouts for each page. Select an image to see it full size.",
+        "I worked out the redesign in Figma: a design system, then desktop, tablet and mobile layouts.",
       ],
       shots: [
         {
