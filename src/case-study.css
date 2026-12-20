@@ -60,7 +60,7 @@
   letter-spacing: -0.035em;
 }
 .cs-body p { max-width: 40rem; font-size: 0.95rem; line-height: 1.7; color: var(--muted); }
-.cs-body p:first-child { font-family: var(--sans); font-size: clamp(1.35rem, 2.6vw, 1.5rem); line-height: 1.4; font-weight: 300; letter-spacing: -0.025em; color: color-mix(in srgb, var(--ink) 85%, transparent); }
+.cs-body p:first-child { font-family: var(--sans); font-size: clamp(1.35rem, 2.6vw, 1.5rem); line-height: 1.4; font-weight: 300; letter-spacing: -0.025em; color: #3d3f4c; }
 .cs-body p + p { margin-top: 1.4rem; }
 
 .cs-shots {
@@ -106,7 +106,7 @@
   max-width: 40rem;
   font-size: 0.95rem;
   line-height: 1.6;
-  color: var(--ink);
+  color: #3d3f4c;
 }
 .cs-goals li:last-child { border-bottom: 1px solid var(--line); }
 
@@ -204,7 +204,7 @@
   margin-top: 0.4rem;
   font-size: 0.8rem;
   line-height: 1.55;
-  color: var(--ink);
+  color: #3d3f4c;
 }
 
 .cs-reflection {
@@ -227,7 +227,7 @@
   font-size: clamp(1.5rem, 2.4vw, 2.1rem);
   line-height: 1.15;
   letter-spacing: -0.025em;
-  color: var(--ink);
+  color: #3d3f4c;
 }
 .cs-decisions p { max-width: 36rem; }
 .cs-decisions .cs-challenge {
@@ -240,7 +240,7 @@
   margin-top: 0.9rem;
   font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   line-height: 1.5;
-  color: var(--ink);
+  color: #3d3f4c;
 }
 .cs-decisions .cs-result {
   margin-top: 0.9rem;
