@@ -20,9 +20,12 @@ function Section({ label, title, paragraphs, children, shots }) {
   );
 }
 
-function Shots({ study, set }) {
+function Shots({ study, set, row }) {
   return (
-    <div className="cs-shots reveal" style={{ "--shot-ratio": study.ratio }}>
+    <div
+      className={`cs-shots reveal${row ? " cs-shots--row" : ""}`}
+      style={{ "--shot-ratio": study.ratio }}
+    >
       {study.shots.map((s) => (
         <figure key={s.key}>
           <div
@@ -191,7 +194,7 @@ function CaseStudy({ study }) {
           label="BEFORE"
           title="Original design"
           paragraphs={study.original}
-          shots={<Shots study={study} set="original" />}
+          shots={<Shots study={study} set="original" row />}
         />
 
         {study.audit && (
@@ -222,7 +225,7 @@ function CaseStudy({ study }) {
           label="AFTER"
           title="The redesign"
           paragraphs={study.redesign}
-          shots={<Shots study={study} set="redesign" />}
+          shots={<Shots study={study} set="redesign" row />}
         />
 
         {study.mobile && (
