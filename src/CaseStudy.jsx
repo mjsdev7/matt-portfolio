@@ -43,6 +43,38 @@ function Shots({ study, set, row }) {
   );
 }
 
+function FigmaShots({ study }) {
+  return (
+    <div
+      className="cs-shots cs-shots--row reveal"
+      style={{ "--shot-ratio": "39 / 20" }}
+    >
+      {study.figma.shots.map((f) => {
+        const src = `/images/${study.slug}/figma-${f.key}.jpg`;
+        return (
+          <figure key={f.key}>
+            <a
+              href={src}
+              target="_blank"
+              rel="noreferrer"
+              className="cs-shot-link"
+              aria-label={`Open ${f.label} full size`}
+            >
+              <div
+                className="cs-shot"
+                style={{ backgroundImage: `url(${src})` }}
+                role="img"
+                aria-label={f.alt}
+              ></div>
+            </a>
+            <figcaption>{f.label.toUpperCase()}</figcaption>
+          </figure>
+        );
+      })}
+    </div>
+  );
+}
+
 function Audit({ study }) {
   const { audit } = study;
   return (
@@ -227,6 +259,15 @@ function CaseStudy({ study }) {
           paragraphs={study.redesign}
           shots={<Shots study={study} set="redesign" row />}
         />
+
+        {study.figma && (
+          <Section
+            label="FIGMA"
+            title={study.figma.title}
+            paragraphs={study.figma.paragraphs}
+            shots={<FigmaShots study={study} />}
+          />
+        )}
 
         {study.mobile && (
           <Section

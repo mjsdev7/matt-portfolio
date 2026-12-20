@@ -53,6 +53,30 @@ const caseStudies = {
       },
     ],
 
+    figma: {
+      title: "In Figma",
+      paragraphs: [
+        "I worked out the redesign in Figma too: a design system with colours, type and components, then desktop layouts and mobile and tablet layouts. Select an image to see it full size.",
+      ],
+      shots: [
+        {
+          key: "system",
+          label: "Design system",
+          alt: "The Meal-Navi design system in Figma, with the colour palette, typography, components and buttons",
+        },
+        {
+          key: "desktop",
+          label: "Desktop layouts",
+          alt: "Meal-Navi desktop layouts in Figma: home, planner, shopping list, log in and sign up",
+        },
+        {
+          key: "responsive",
+          label: "Mobile and tablet layouts",
+          alt: "Meal-Navi mobile and tablet layouts in Figma, with menu open and closed versions",
+        },
+      ],
+    },
+
     mobile: {
       title: "On a phone",
       paragraphs: [
@@ -169,6 +193,30 @@ const caseStudies = {
       { key: "campground", label: "Campground page" },
     ],
     ratio: "16 / 10",
+
+    figma: {
+      title: "In Figma",
+      paragraphs: [
+        "I worked out the redesign in Figma. The file has a design system with colours, type styles and buttons, then desktop layouts and tablet and mobile layouts for each page. Select an image to see it full size.",
+      ],
+      shots: [
+        {
+          key: "system",
+          label: "Design system",
+          alt: "The Camp-Navi design system in Figma, with colours, typography, buttons and navigation",
+        },
+        {
+          key: "desktop",
+          label: "Desktop layouts",
+          alt: "Camp-Navi desktop layouts in Figma: homepage, explore, campground page, discover Japan, add a campground, log in and sign up",
+        },
+        {
+          key: "responsive",
+          label: "Tablet and mobile layouts",
+          alt: "Camp-Navi tablet and mobile layouts in Figma, with menu open and closed versions",
+        },
+      ],
+    },
 
     mobile: {
       title: "Designed for the phone",

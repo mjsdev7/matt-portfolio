@@ -81,6 +81,7 @@
 .cs-shots figcaption { margin-top: 0.9rem; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--muted); }
 .cs-shots--row { grid-template-columns: repeat(3, 1fr); }
 .cs-shots--row figure:first-child { grid-column: auto; }
+.cs-shot-link { display: block; }
 
 .cs-priorities { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(2rem, 4vw, 4rem); }
 .cs-priorities li { padding: 1.5rem 0 2.25rem; border-top: 1px solid var(--line); }
