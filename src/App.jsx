@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import "./App.css";
 import "./animations.css";
 import "./hero-fullscreen.css";
@@ -58,6 +59,7 @@ const steps = [
 
 const statement =
   "I’m Matt, a UX/UI designer and full-stack developer from England, now living in Japan. I design and build websites and apps from start to finish, and I love making things that work as well as they look.";
+
 function Letters({ text }) {
   return text.split(" ").map((word, w, all) => (
     <span key={w}>
@@ -80,41 +82,54 @@ function Home() {
     const id = window.location.hash.slice(1);
     const target =
       id && !id.startsWith("/") ? document.getElementById(id) : null;
-    if (target) window.scrollTo({ top: target.offsetTop, behavior: "instant" });
+
+    if (target) {
+      window.scrollTo({ top: target.offsetTop, behavior: "instant" });
+    }
   }, []);
+
   useEffect(() => {
     const el = statementRef.current;
     if (!el) return;
+
     const words = el.querySelectorAll(".word");
+
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       words.forEach((w) => w.classList.add("lit"));
       el.classList.add("done");
       return;
     }
+
     let ticking = false;
+
     const update = () => {
       const r = el.getBoundingClientRect();
-      const travel = r.height - window.innerHeight; // how far the screen stays pinned
+      const travel = r.height - window.innerHeight;
       const p = Math.min(1, Math.max(0, -r.top / (travel * 0.85)));
       const lit = Math.round(p * words.length);
+
       words.forEach((w, i) => w.classList.toggle("lit", i < lit));
       el.classList.toggle("done", p >= 1);
       ticking = false;
     };
+
     const onScroll = () => {
       if (!ticking) {
         ticking = true;
         requestAnimationFrame(update);
       }
     };
+
     update();
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
+
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };
   }, []);
+
   useEffect(() => {
     const io = new IntersectionObserver(
       (entries) =>
@@ -126,47 +141,63 @@ function Home() {
         }),
       { threshold: 0.12 },
     );
+
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
     return () => io.disconnect();
   }, []);
+
   useEffect(() => {
     const scenes = document.querySelectorAll(".scene");
+
     const still = [
       window.matchMedia("(prefers-reduced-motion: reduce)"),
       window.matchMedia("(max-width: 860px)"),
     ];
+
     let ticking = false;
+
     const update = () => {
       const vh = window.innerHeight;
       const skip = still.some((m) => m.matches);
+
       scenes.forEach((el) => {
         const r = el.getBoundingClientRect();
+
         if (!skip && (r.bottom < -vh || r.top > vh * 2)) return;
+
         const travel = r.height - vh;
         const p =
           skip || travel <= 0 ? 1 : Math.min(1, Math.max(0, -r.top / travel));
+
         el.style.setProperty("--p", p.toFixed(4));
       });
+
       ticking = false;
     };
+
     const onScroll = () => {
       if (!ticking) {
         ticking = true;
         requestAnimationFrame(update);
       }
     };
+
     update();
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
+
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };
   }, []);
+
   const setPointer = (el, x, y) => {
     el.style.setProperty("--px", x.toFixed(3));
     el.style.setProperty("--py", y.toFixed(3));
   };
+
   const onHeroMove = (e) => {
     setPointer(
       e.currentTarget,
@@ -174,6 +205,7 @@ function Home() {
       e.clientY / window.innerHeight - 0.5,
     );
   };
+
   const onHeroLeave = (e) => setPointer(e.currentTarget, 0, 0);
 
   return (
@@ -222,6 +254,7 @@ function Home() {
                     <Letters text="Digital craft." />
                   </span>
                 </span>
+
                 <span className="line">
                   <em className="line-inner">
                     <Letters text="Human instinct." />
@@ -246,6 +279,7 @@ function Home() {
                 </span>
               ))}
             </p>
+
             <div className="statement-cta">
               <a href="#contact" className="hero-button">
                 Let’s make something matter <span>↗</span>
@@ -262,6 +296,7 @@ function Home() {
                 <span className="section-label">SELECTED WORK</span>
                 <h2>Useful by design.</h2>
               </div>
+
               <span className="section-side-note open-window">
                 Two self-initiated concepts / 2026
               </span>
@@ -278,6 +313,7 @@ function Home() {
                   <div className="project-text open-window">
                     <div className="project-title">
                       <span className="project-type">{p.label}</span>
+
                       <h3>
                         <a href={p.href} target="_blank" rel="noreferrer">
                           {p.title} <span>↗</span>
@@ -291,8 +327,10 @@ function Home() {
                         <br />
                         {p.lines[1]}
                       </p>
+
                       <div className="project-meta">
                         <span>UX/UI design · Full-stack development</span>
+
                         {p.caseStudy ? (
                           <a href={p.caseStudy}>Read case study ↗</a>
                         ) : (
@@ -303,6 +341,7 @@ function Home() {
                       </div>
                     </div>
                   </div>
+
                   <div className="project-media open-window">
                     <a
                       href={p.href}
@@ -327,6 +366,7 @@ function Home() {
                 role="img"
                 aria-label="Matt Swales"
               ></div>
+
               <span className="portrait-caption">
                 MATT SWALES / AICHI, JAPAN
               </span>
@@ -334,22 +374,27 @@ function Home() {
 
             <div className="about-text reveal">
               <span className="section-label">A LITTLE ABOUT ME</span>
+
               <h2>A designer’s eye. A developer’s mind.</h2>
+
               <p className="about-lead">
                 I’m Matt Swales, a UX/UI designer and full-stack developer from
                 England, now living in Japan. I make complicated things feel
                 simple, without making them feel ordinary.
               </p>
+
               <p className="about-body">
                 I enjoy working across both design and development, turning
                 ideas into digital experiences that look good and feel easy to
                 use. From the first Figma design to the final details in the
                 browser, I like being involved in the whole process.
               </p>
+
               <div className="about-skills">
                 <span className="section-label">
                   THINKING, DESIGNING & BUILDING WITH
                 </span>
+
                 <p>
                   Figma · UX/UI · HTML · CSS · JavaScript · React · Node ·
                   Express · MongoDB.
@@ -364,11 +409,13 @@ function Home() {
           <div className="scene-stick process-grid">
             <div className="process-intro reveal">
               <span className="section-label">HOW I WORK</span>
+
               <h2>
                 A clear process.
                 <br />
                 Room to explore.
               </h2>
+
               <p>
                 Not a straight line, but a thoughtful loop. Each step brings the
                 product closer to the people who will use it.
@@ -391,6 +438,7 @@ function Home() {
           <div className="contact-stick">
             <div className="contact-top reveal">
               <span className="section-label">GET IN TOUCH</span>
+
               <p>
                 Hiring, or have a project in mind? I’d love to hear from you.
               </p>
@@ -400,13 +448,16 @@ function Home() {
               <p className="contact-kicker">
                 Something good starts with hello.
               </p>
+
               <a className="contact-email" href="mailto:m.j.swales@hotmail.com">
                 m.j.swales@hotmail.com <span>↗</span>
               </a>
+
               <div className="contact-links">
                 <a href="/Matt-Swales-CV.pdf" target="_blank" rel="noreferrer">
                   Resume
                 </a>
+
                 <a
                   href="https://github.com/mjsdev7"
                   target="_blank"
@@ -431,14 +482,24 @@ function Home() {
 
 function App() {
   const [route, setRoute] = useState(window.location.hash);
+
   useEffect(() => {
     const onHash = () => setRoute(window.location.hash);
+
     window.addEventListener("hashchange", onHash);
+
     return () => window.removeEventListener("hashchange", onHash);
   }, []);
+
   const slug = route.startsWith("#/") ? route.slice(2) : null;
   const study = slug && caseStudies[slug];
-  return study ? <CaseStudy key={slug} study={study} /> : <Home />;
+
+  return (
+    <>
+      {study ? <CaseStudy key={slug} study={study} /> : <Home />}
+      <Analytics />
+    </>
+  );
 }
 
 export default App;
