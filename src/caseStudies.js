@@ -30,6 +30,29 @@ const caseStudies = {
     ],
     ratio: "16 / 9",
 
+    problem: {
+      paragraphs: [
+        "Meal-Navi had the features it needed: a weekly planner and a shopping list in one place. But the first version looked plain, with default-looking styling that gave the product no character. People plan meals every week, so I wanted it to feel inviting to come back to.",
+      ],
+    },
+
+    decisions: [
+      {
+        title: "A look with more character",
+        challenge:
+          "The first version looked plain, so nothing set it apart or gave it a personality.",
+        decision:
+          "I moved to an editorial direction, with serif headings, food and lifestyle photography, and more white space.",
+      },
+      {
+        title: "The same look on every screen",
+        challenge:
+          "The homepage, planner and shopping list needed to feel like one product.",
+        decision:
+          "I carried the new direction across all three and worked on the interactive components and their states, so they behave the same way throughout.",
+      },
+    ],
+
     mobile: {
       title: "On a phone",
       paragraphs: [
